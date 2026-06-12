@@ -5,14 +5,14 @@ from datetime import date, timedelta
 
 import streamlit as st
 
-from cms.lib.data_loader import (
+from lib.data_loader import (
     load_content_gap,
     load_rewrite_priority,
     load_search_queries,
     load_weekly_reports,
     load_content_gap_candidates,
 )
-from cms.lib.github_client import GitHubClient
+from lib.github_client import GitHubClient
 
 
 def render(client: GitHubClient) -> None:

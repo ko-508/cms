@@ -3,8 +3,8 @@ from __future__ import annotations
 
 import streamlit as st
 
-from cms.lib.data_loader import invalidate
-from cms.lib.github_client import GitHubClient, GitHubError
+from lib.data_loader import invalidate
+from lib.github_client import GitHubClient, GitHubError
 
 
 _WORKFLOWS = [

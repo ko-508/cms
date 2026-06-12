@@ -7,10 +7,10 @@ from datetime import date as Date
 import markdown as md_lib
 import streamlit as st
 
-from cms.lib.article import Article, serialize, validate, char_count
-from cms.lib.data_loader import load_all_articles, load_queue_csv, invalidate
-from cms.lib.generator import generate_draft, safe_slug
-from cms.lib.github_client import GitHubClient, GitHubError
+from lib.article import Article, serialize, validate, char_count
+from lib.data_loader import load_all_articles, load_queue_csv, invalidate
+from lib.generator import generate_draft, safe_slug
+from lib.github_client import GitHubClient, GitHubError
 
 
 _MD_EXTENSIONS = ["fenced_code", "tables", "nl2br", "sane_lists"]

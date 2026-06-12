@@ -5,8 +5,8 @@ from datetime import datetime, timezone
 
 import streamlit as st
 
-from cms.lib.data_loader import load_incident_flags, load_all_articles, load_search_queries
-from cms.lib.github_client import GitHubClient
+from lib.data_loader import load_incident_flags, load_all_articles, load_search_queries
+from lib.github_client import GitHubClient
 
 
 def render(client: GitHubClient) -> None:

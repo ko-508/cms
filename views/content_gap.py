@@ -3,13 +3,13 @@ from __future__ import annotations
 
 import streamlit as st
 
-from cms.lib.data_loader import (
+from lib.data_loader import (
     load_content_gap,
     load_content_gap_candidates,
     load_queue_csv,
     save_queue_csv,
 )
-from cms.lib.github_client import GitHubClient
+from lib.github_client import GitHubClient
 
 _QUEUE_FIELDS = ["tool", "status_code", "official_meaning", "causes", "solutions"]
 

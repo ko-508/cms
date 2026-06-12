@@ -10,8 +10,8 @@ from typing import Any
 
 import streamlit as st
 
-from cms.lib.github_client import GitHubClient, GitHubError
-from cms.lib.article import Article, parse
+from lib.github_client import GitHubClient, GitHubError
+from lib.article import Article, parse
 
 CACHE_TTL = 300  # 5分
 

@@ -4,8 +4,8 @@ from __future__ import annotations
 import pandas as pd
 import streamlit as st
 
-from cms.lib.data_loader import load_rewrite_experiments
-from cms.lib.github_client import GitHubClient
+from lib.data_loader import load_rewrite_experiments
+from lib.github_client import GitHubClient
 
 
 def render(client: GitHubClient) -> None:

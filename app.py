@@ -5,8 +5,8 @@ import os
 
 import streamlit as st
 
-from cms.lib.github_client import GitHubClient
-from cms.views import (
+from lib.github_client import GitHubClient
+from views import (
     dashboard,
     articles,
     article_edit,

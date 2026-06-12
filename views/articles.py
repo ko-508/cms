@@ -4,14 +4,14 @@ from __future__ import annotations
 import pandas as pd
 import streamlit as st
 
-from cms.lib.article import Article
-from cms.lib.data_loader import (
+from lib.article import Article
+from lib.data_loader import (
     load_all_articles,
     load_search_queries,
     load_rewrite_priority,
     invalidate,
 )
-from cms.lib.github_client import GitHubClient
+from lib.github_client import GitHubClient
 
 
 def render(client: GitHubClient) -> None:
